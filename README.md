@@ -38,6 +38,13 @@ Since 2020, we’ve been part of **FOS Group S.p.A.**, expanding our expertise i
 🔹 [**Digital Learning**](https://www.inrebus.education/)
 
 
+### 👥 Team Members on GitHub
+
+| Avatar | Name | GitHub Profile | LinkedIn |
+| :---: | :--- | :--- | :--- |
+| <img src="https://github.com/GiorgioAntonelli94.png" width="40" style="border-radius:50%"> | **Giorgio Antonelli** | [@GiorgioAntonelli94](https://github.com/GiorgioAntonelli94) | ([LINK_LINKEDIN](https://www.linkedin.com/in/giorgio-antonelli-recruiter/)) |
+
+---
 
 
 
